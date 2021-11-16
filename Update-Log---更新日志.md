@@ -1,4 +1,4 @@
-* [V1.3](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.3)
+* [V1.3 preview](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.3)
 
   **Waring: this is a preview version, may cause boot slower**
 
@@ -21,7 +21,7 @@
   * UI重修，关于页面添加更多使用帮助
   * 由于较V1.1改动大，遇到问题请卸载重装模块
   * 移除旧的工作模式，放弃支持虚拟框架
-* [V1.2](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.2)
+* [V1.2 preview](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.2)
 
   **This is a preview version, which means**
 
