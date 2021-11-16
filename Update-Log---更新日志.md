@@ -1,7 +1,7 @@
 
 ***
 
-[V1.3 preview](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.3)
+### [V1.3 preview](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.3)
 
   **Waring: this is a preview version, may cause boot slower**
 
@@ -27,7 +27,7 @@
 
 ***
 
-[V1.2 preview](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.2)
+### [V1.2 preview](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.2)
 
   **This is a preview version, which means**
 
@@ -38,8 +38,8 @@
 
 ***
 
-[V1.1](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.1)
+### [V1.1](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.1)
 
 ***
 
-[V1.0](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.0)
+### [V1.0](https://github.com/Dr-TSNG/Hide-My-Applist/tree/V1.0)
